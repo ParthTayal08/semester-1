@@ -7,7 +7,14 @@ class Point:
 
     # Add constructor here
 
+def __init__(self, x, y):
+        self.x = x
+        self.y = y
+
     # Add distance() method here
+
+def distance(self):
+        return (self.x ** 2 + self.y ** 2) ** 0.5
 
     # Add distance_to() method here
     # (This will need a parameter representing another point)

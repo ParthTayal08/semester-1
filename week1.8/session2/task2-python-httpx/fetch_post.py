@@ -1,11 +1,18 @@
 """
 Task 2: Fetch and display a post Using GET Request
 """
-
 import httpx
 
-url = "https://httpbin.io/json"
 
-response = httpx.get(url)   # httpx object, get() method, returns a response object
+def get_json(url):
+    response = httpx.get(url)
+    print(response.status_code)
+    if response.status_code == 200:
+        return response.json()
+    print("Error")
+    return None
 
-print(response.json())      # response object, json() method
+
+if __name__ == "__main__":
+    print(get_json("https://httpbin.io/json"))
+    print(get_json("https://httpbin.io/jsoon"))

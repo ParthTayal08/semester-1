@@ -16,3 +16,12 @@ plt.show()  # display
 # - Plot in different ways
 # Read matplotlib documentation
 # - Test some other plotting functions
+
+x2 = [k * 0.5 for k in range(20)]
+y2 = [k * k for k in x2]
+
+plt.plot(x2,y2)
+plt.xlime(0, 0.5)
+plt.ylime(0,25)
+
+plt.annotate("here", xy=(3, 9), xytext=(1,15), arrowprops= {"arrowstyle": "->"})

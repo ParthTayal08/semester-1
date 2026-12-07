@@ -2,7 +2,7 @@
 
 class Money:
     """
-    An amount of money, in British Pounds Sterling.
+    An amount of money in British Pounds Sterling.
     """
 
     def __init__(self, pounds, pence):

@@ -6,8 +6,13 @@ def calculate_total(price, tax_rate):
     total = price + tax
     return total
 
+
 item_price = 20
 tax_percentage = 0.05
 
 final_amount = calculate_total(item_price, tax_percentage)
 print(f"Final Amount: {final_amount}")
+
+
+#The final  amount - that we calculated here item_price
+#what does the symmetric difference stand for in the main line

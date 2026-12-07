@@ -9,7 +9,7 @@ to `Circle`.
 Your `__contains__()` method should have a parameter to represent the object
 that appears to the right of the `in` operator. You can assume that this
 is always a `Point` object.
-
+ 
 The ever-present `self` parameter represents the `Circle` object that
 appears to the left of the `in` operator.
 

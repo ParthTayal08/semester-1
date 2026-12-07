@@ -1,10 +1,5 @@
-
-# function implementation
-
-def rectangle_area( ):  # define suitable input data
-    # ...               # implement the function
-    return              # return an appropriate value
-
-# testing the function
-
-print(f"Area is {rectangle_area( )}")   # provide suitable data matching your inputs
+def calculate_rectangle_area(width: float, height: float) -> float:
+    """Calculate and return the area of a rectangle given width and height."""
+    if width < 0 or height < 0:
+        raise ValueError("Width and height must be non-negative.")
+    return float(width * height)

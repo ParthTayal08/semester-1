@@ -12,3 +12,12 @@
 
 -- And to see a count of the total number of tuples
 SELECT COUNT(*) as Cardinality FROM customers; 
+
+-- customers degree 7 cardinality 180
+-- restaurants degree 5 cardinality 30
+-- menu_items degree 5 cardinality 270
+-- drivers degree 4 cardinality 18
+-- orders degree 7 cardinality 1300
+-- order_items degree 3 cardinality 2693
+-- reviews degree 4 cardinality 412
+

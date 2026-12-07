@@ -3,6 +3,8 @@ import pandas
 data = pandas.read_csv("lifestyle_data.csv")
 
 # What data type is `data` as output from the `read_csv()` method?
+#pandas.dataframe
+print(type(data))
 
 # For each of the following pieces of information, try and use pandas to find the answer from the dataset in 'data'
 # - You can open the csv file to see what data is available.
@@ -11,13 +13,27 @@ data = pandas.read_csv("lifestyle_data.csv")
 
 # Find the total number of students
 
+total_students = len(data)
+print("total students:", total_students)
+
 # Find the mean average GPA of the students
+mean_gpa = data["gpa"].mean()
+print("the mean gpa:", mean_gpa)
 
 # Find the standard deviation of how much sleep students get per day
 
+sleep_std = data["Sleep_Hours_Per_Day"].std()
+print(":", sleep_std)
+
 # Find the maximum amount of study hours per day
 
+max_study = data["Study_Hours_Per_Day"].max()
+print("Max study hours:", max_study)
+
 # Sort the students by social hours per day ascending (lowest -> highest)
+
+sorted_by_social = data.sort_values(by="Social_Hours_Per_Day", ascending=True)
+print(sorted_by_social.head())
 
 # Add a column 'Total_hours' which adds together all the Hours_Per_Day columns into one
 

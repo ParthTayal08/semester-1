@@ -9,8 +9,7 @@ class MarkError(Exception):
 
     To be valid, a mark must be an integer in the range 0-100.
     """
-
-
+    
 def read_marks(filename):
     """
     Given the name of a CSV file, reads student names and exam marks from
@@ -21,7 +20,10 @@ def read_marks(filename):
         infile.readline()  # skip column headings
         for line in infile:
             name, mark = line.strip().split(",")
-            data[name] = mark
+            try:
+                data[name] = int(mark)
+            except ValueError as exc:
+                raise MarkError(f"invalid}")
         return data
 
 

@@ -31,7 +31,7 @@ graphs. You can still enter user inputs - a pop-up box will appear in the top
 centre of the screen for this.
 
 To re-run code after changes, close the interactive window and re-run it using
-the steps above.
+the steps above. 
 
 If there are errors in your code, the interactive window will print them
 out to you.

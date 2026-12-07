@@ -12,4 +12,4 @@ def comfort_level(temperature):
     elif temperature > 25.0:
         return "HOT"
     else:
-        return "OK"
+        return "OK" 

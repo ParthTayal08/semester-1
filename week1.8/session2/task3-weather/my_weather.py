@@ -1,14 +1,13 @@
-
 import httpx
 import pandas as pd
 import matplotlib.pyplot as plt
 
-api_key="U6KXJTZC2E8VGH39PD7UMG4BZ"   # your API key
+api_key="TVNZTTF6FRE8DAYK2VGLLFPMZ"   # your API key
 
 city="Leeds"     # city location
 country="UK"     # country location
 
-elements = "include=days&elements=tempmax,tempmin,temp"   # request history of temperature data for Leeds
+elements = "include=days&elements=datetime,tempmax,tempmin,temp"   # request history of temperature data for Leeds
 
 # URL location of the API for time history forecasts
 base = "https://weather.visualcrossing.com/VisualCrossingWebServices/rest/services/timeline/"
@@ -21,6 +20,8 @@ response = httpx.get(url)
 
 # status code (should be checked)
 print(response.status_code)
+if response.status_code != 200:
+    exit()
 
 # json data
 data = response.json()
@@ -36,16 +37,26 @@ print(temp_data)
 # use pandas to convert data to  dataframe
 
 df = pd.DataFrame(temp_data)
+print(df)
 
 # using matplotlib plot the 3 data sets: (tempmin,temp,tempmax) as line graphs
-
-df.plot()
-
-plt.show()
-
-# annotate the graph with axis labels
 
 # note that temperature is in Farenheit (F)
 # convert to Celcius before plotting 
 
-# using the documentation explore other data, eg. rainfall  
+df["tempmax"] = (df["tempmax"] - 32) * 5 / 9
+df["tempmin"] = (df["tempmin"] - 32) * 5 / 9
+df["temp"] = (df["temp"] - 32) * 5 / 9
+
+plt.plot(df["datetime"], df["tempmax"])
+plt.plot(df["datetime"], df["tempmin"])
+plt.plot(df["datetime"], df["temp"])
+
+# annotate the graph with axis labels
+
+plt.xlabel("Date")
+plt.ylabel("Temperature (C)")
+
+plt.show()
+
+# using the documentation explore other data, eg. rainfall

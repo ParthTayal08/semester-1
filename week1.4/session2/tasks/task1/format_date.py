@@ -5,11 +5,21 @@
 # value to be "-". The function returns the formatted date as a string
 # in the format day-month-year with the default separator.
 
+def format_date(day, month, year, separator="-"):  
+    # complete your code here
+    formatted_date = f"{day}{separator}{month}{separator}{year}"
+    return formatted_date
 
-def format_data(day, month, year, separator):
+
+# Default separator ("-")
+print(format_date(5, 12, 2026))
+
+# Test with custom separators
+print(format_date(5, 12, 2026, "/"))
+print(format_date(5, 12, 2026, ":"))
+print(format_date(5, 12, 2026, "."))
     # complete your code here
 
-    return formatted_date
 
 
 # Write code to test the function with separators such as "/", ":", "."

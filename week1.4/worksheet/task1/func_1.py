@@ -1,7 +1,9 @@
 
 def func_1(lst_value): 
     ''' 
-    write your docstring to explain the function 
+    write your docstring to explain the function
+    we are calculating and returning the average 
+    of the numbers in the list 
     ''' 
 
     sum = 0 

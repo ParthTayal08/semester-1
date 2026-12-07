@@ -19,8 +19,21 @@ def digits_sum(number):
     """
     # complete your code here
     # base case
+    if number < 10:
+        return number
 
     # recursive case
+    last_digit = number % 10
+    remaining = number // 10
+    return last_digit + digits_sum(remaining)
+
+def digits_sum_loop(number):
+    total = 0
+    while number > 0:
+        last_digit = number % 10
+        total = total + last_digit
+        number = number // 10
+    return total
 
 
 # check if correct output is produced

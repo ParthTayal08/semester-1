@@ -16,6 +16,15 @@ class Money:
         # - pence is not negative and not greater than 99
         # Raise appropriate exceptions if any of these are violated
 
+        if not isinstance(pounds, int):
+            raise TypeError("pounds must be an integer")
+        if pounds < 0:
+            raise ValueError("pounds must not be negative")
+        if not isinstance(pence, int):
+            raise TypeError("pence must be a integer")
+        if pence < 0 or pence > 99:
+            raise ValueError("pence has to be between 0 and 99")
+
         self.pounds = pounds
         self.pence = pence
 

@@ -28,4 +28,6 @@ Note the reply and identify:
 
 What is the difference if we request content that does not exist?
 
+#code should just check the status code first before tryning the reponse
+
 `httpx https://httpbin.io/jsoon​`

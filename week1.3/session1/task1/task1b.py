@@ -8,5 +8,7 @@ while fruit:
 
 
 # Why does this work?
+#Because a empty list in python is falsey and a list with items is listed as true so when the list eventually become
+#es empty the while loop does not run 
 
 # What features of Python does it rely on?
